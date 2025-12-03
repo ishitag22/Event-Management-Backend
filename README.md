@@ -1,39 +1,80 @@
-# 🌟 Event Management System
+# 🌟 Event Management System – Backend (C# .NET Web API)
 
-## 📌 Project Overview
-The Event Management System is a full-featured platform designed to simplify the process of discovering, booking, and managing events. It allows users to explore event details, book tickets, make secure payments, and receive booking confirmations. Organizers can manage event listings and ticket availability, while admins oversee feedback and user interactions.
+## 📌 Overview
+The backend of the Event Management System is developed using **C# .NET Web API**, providing secure and scalable services for authentication, event management, ticket booking, payments, and feedback handling. It uses **MySQL** as the database and exposes REST APIs to the frontend.
 
-## 🚀 Key Features
-- View detailed event information including artist, location, time, description, and feedback.
-- Book tickets with real-time seat availability and dynamic pricing.
-- Integrated payment gateway supporting UPI, NetBanking, and card payments.
-- Booking confirmation screen with downloadable and shareable tickets.
-- Admin dashboard for managing feedback, events, and user interactions.
-- User profile with booking history, payment records, and settings.
+---
 
-## 🛠️ Technologies Used
-- **Frontend:** HTML, CSS, JavaScript, React.js
-- **Backend:** C#, .NET(Web API)
-- **Database:** MySQL
-- **Payment Integration:** Razorpay / Stripe API
-- **Version Control:** Git & GitHub
+## 🚀 Features
+- User authentication (login/register)  
+- Event listing & detailed info  
+- Real-time ticket availability  
+- Payment gateway integration (Razorpay / Stripe)  
+- Booking confirmation & history  
+- Admin APIs for events, feedback & user management  
+- Entity Framework-based CRUD operations  
 
-## 🧩 Setup Instructions
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/IshitaGaur22/Event-Management.git
+---
 
-## 👥 Contributors
+## 🛠️ Tech Stack
+- **C#**, **.NET Web API**
+- **MySQL**
+- **Entity Framework Core**
+- **Swagger** (API documentation)
+- **Razorpay / Stripe APIs**
 
-Ishita Gaur – Ticket Booking, Event Details, Booking Flow   
+---
 
-Swathi Kancharla – Event Management Dashboard     
+## 🧩 Setup & Run Instructions
 
-Mousoomi Shit – Feedback and Replies Module     
+### 1️⃣ Clone the repository
+```bash
+git clone https://github.com/Ishitag22/Event-Management-Backend.git
+```
+### 2️⃣ Navigate to project folder
+```bash
+cd Event-Management-Backend
+```
+### 3️⃣ Restore required packages
+```bash
+dotnet restore
+```
+### 4️⃣ Configure your MySQL Database
+Open the appsettings.json file and update:
+```json
+"ConnectionStrings": {
+  "DefaultConnection": "server=localhost;database=eventdb;user=root;password=YOUR_PASSWORD;"
+}
+```
+### 5️⃣ Apply EF Core migrations (if available)
+```bash
+dotnet ef database update
+```
+### 6️⃣ Run the backend server
+```bash
+dotnet run
+```
+### 7️⃣ API Endpoints will run on
+```arduino
+http://localhost:5000
+or
+https://localhost:7000
+```
+Visit Swagger UI at:
+```bash
+/swagger
+```
+👥 Contributors
 
-Akhila Sivayogi – Login & Registration    
+Ishita Gaur – Ticket Booking API, Event Details, Booking Flow
 
-BhavyaSree Umitti – Payment Integration, Notifications, History   
+Swathi Kancharla – Admin Event Management APIs
+
+Mousoomi Shit – Feedback Module APIs
+
+Akhila Sivayogi – Authentication APIs
+
+BhavyaSree Umitti – Payments, Notifications, History APIs  
 
 
 
